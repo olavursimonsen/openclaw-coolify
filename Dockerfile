@@ -1,2 +1,3 @@
 FROM ghcr.io/openclaw/moltbot:main
-CMD ["moltbot","gateway","--port","18789"]
+WORKDIR /app
+CMD ["node","/app/moltbot.mjs","gateway","--port","18789"]
